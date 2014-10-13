@@ -30,27 +30,57 @@ represents true or false
 ###Examples
 `boolean myBoolean = true;`
 
-**String**
+##String
 represents sequence of text
+###examples
+`string myString = "ahoj, ako sa mas?";`
 
-**Arrays**
+##Arrays
 type[] my_array = new type[size]
+###Examples
+`int[] my_array = new int[10];`
 
-**Object**
+##Object
 it is an instance of the class
+###Examples
+`MyObject myObject = new MyObject(int 10);`
 
-**Set**
+##Set
 Set<Type> s = new Set<Type>();
+###Examples
+`Set<int> intSet = new Set<int>();`
+`intSet.insert(10)`
 
-**HashMap** 
+##HashMap 
 HashMap<Type, Type> hm = new HashMap<Type, Type>();
+###Examples
+`HashMap<int, int> myHashMap = new HashMap<int, int>();`
+`myHashMap.insert(10,10);`
 
-**Forcycles**
-* while ... do {...}
-* do {...} while (...)
-* foreach (...) {...}
-* for (...) {...}
+##Forcycles
+* `while ... do {...}`
+* `do {...} while (...)`
+* `foreach (...) {...}`
+* `for (...) {...}`
+###Examples
+`int counter = 0;
+ while (counter < 10) do {
+   counter = counter + 1;
+  }`
 
+ `int counter = 0;
+  do {
+    counter = counter + 1;
+  } while (counter < 10);`
+
+  `int[] myArray = new int[10];
+   for (int i=0;i<10;i++) {
+      int[i] = i;
+   }
+   int sum = 0;
+   foreach(myArray as item) {
+     sum = sum + item;
+   }`
 **Conditions**
 * if (...) {...}
 * if (....) {...} else {...}
