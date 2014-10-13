@@ -81,11 +81,12 @@ HashMap<Type, Type> hm = new HashMap<Type, Type>();
    foreach(myArray as item) {
      sum = sum + item;
    }`
-**Conditions**
-* if (...) {...}
-* if (....) {...} else {...}
-* if (....) {...} elseif (...) {...}
-* switch: case (...) : {...} break; case (...) : {...} break; default : {....} break;
+
+##Conditions
+* `if (...) {...}`
+* `if (....) {...} else {...}`
+* `if (....) {...} elseif (...) {...}`
+* `switch: case (...) : {...} break; case (...) : {...} break; default : {....} break;`
 
 **Classes**
 ** class NameOfClass { ... }
