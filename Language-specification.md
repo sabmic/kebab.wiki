@@ -10,7 +10,8 @@ It is possible to use two types of comments:
 * /* your_comment */
 
 ##Keywords
-Following words are reserverd as keywords and cannot be used as variables. \\
+Following words are reserverd as keywords and cannot be used as variables. 
+
 boolean, break, byte, case, char, class, const, continue, default, do, double, else, elseif, enum,          int,short, for, float, if, long, new,   private,  protected, public, return, switch, this, void, while
 
 **Primitive Types**
