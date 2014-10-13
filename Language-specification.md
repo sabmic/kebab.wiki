@@ -22,8 +22,17 @@ represents true or false
 **String**
 represents sequence of text
 
+**Arrays**
+type[] my_array = new type[size]
+
 **Object**
 it is an instance of the class
+
+**Set**
+Set<Type> s = new Set<Type>();
+
+**HashMap** 
+HashMap<Type, Type> hm = new HashMap<Type, Type>();
 
 **Forcycles**
 * while ... do {...}
@@ -47,6 +56,9 @@ return_type function nameOfFunctions(type Var1, type Var2, ... type VarX) {
   return ....;
 }
 
+**Classes**
+* variables: their visibility can be set as private or public
+* has to have contructor 
 
 
 
