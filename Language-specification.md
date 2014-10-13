@@ -57,8 +57,26 @@ return_type function nameOfFunctions(type Var1, type Var2, ... type VarX) {
 }
 
 **Classes**
-* variables: their visibility can be set as private or public
+* variables and functions: their visibility can be set as private or public (access level)
 * has to have contructor 
 
+**Operators**
+* +,-,*,/, %
+* =, ==, !=, >, <, <>
+* &&, ||
+* NOT, AND, OR, IN
 
+**Example**
+class myClass {
+  private int pom = 0;
+  public int i = 0;
 
+  public int function doubleValue(int a) {
+    int result = a * 2;
+    return result;
+  }
+
+}
+
+myClass tralala = new myClass();
+int r = tralala->doubleValue(10)
