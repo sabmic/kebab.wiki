@@ -25,6 +25,28 @@ represents sequence of text
 **Object**
 it is an instance of the class
 
+**Forcycles**
+* while ... do {...}
+* do {...} while (...)
+* foreach (...) {...}
+* for (...) {...}
+
+**Conditions**
+* if (...) {...}
+* if (....) {...} else {...}
+* if (....) {...} elseif (...) {...}
+* switch: case (...) : {...} break; case (...) : {...} break; default : {....} break;
+
+**Classes**
+** class NameOfClass { ... }
+** __constructor(...) {...}
+
+**Functions**
+return_type function nameOfFunctions(type Var1, type Var2, ... type VarX) {
+  ....;
+  return ....;
+}
+
 
 
 
