@@ -1,4 +1,4 @@
-KeBab is a programming language that is in the phase of developing at this moment. The future language was created as a school project but who knows where we will go with it. Sky is the limit! 
+**KeBab** is a programming language that is in the phase of developing at this moment. The future language was created as a school project but who knows where we will go with it. Sky is the limit! 
 
 KeBab is Turing-complete language supporting C's external functions, that support reading from standart input and writing to standart output. It is case-sensitive and all variables have to be typed.
 
@@ -9,8 +9,8 @@ It is possible to use two types of comments:
 * // your_comment
 * /* your_comment */
 
-**Keywords**
-Following words are reserverd as keywords and cannot be used as variables.
+##Keywords
+Following words are reserverd as keywords and cannot be used as variables. \\
 boolean, break, byte, case, char, class, const, continue, default, do, double, else, elseif, enum,          int,short, for, float, if, long, new,   private,  protected, public, return, switch, this, void, while
 
 **Primitive Types**
