@@ -10,15 +10,25 @@ It is possible to use two types of comments:
 * /* your_comment */
 
 ##Keywords
-Following words are reserverd as keywords and cannot be used as variables. 
+Following words are reserverd as keywords and cannot be used as variables: 
 
 boolean, break, byte, case, char, class, const, continue, default, do, double, else, elseif, enum,          int,short, for, float, if, long, new,   private,  protected, public, return, switch, this, void, while
 
-**Primitive Types**
+#Types
+##Primitive Types
  byte, short, int, long, char,  float, double  
+###Examples
+`byte myByte = 2;`
+`short myShort = 10;`
+`int myInt = 12;`
+`long myLong = 34`;
+`char myChar = 'A';`
+`float myFloat = 10.20;`
 
-**Boolean**
+##Boolean
 represents true or false
+###Examples
+`boolean myBoolean = true;`
 
 **String**
 represents sequence of text
