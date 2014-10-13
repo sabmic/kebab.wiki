@@ -4,10 +4,10 @@ KeBab is Turing-complete language supporting C's external functions, that suppor
 
 The name of variables, classes or functions is a string composed of characters, digits or underscores. It can not started with a digit. 
 
-**Comments**
-`It is possible to use two types of comments:`
-`* // your_comment`
-`* /* your_comment */`
+#Comments
+It is possible to use two types of comments:
+* // your_comment
+* /* your_comment */
 
 **Keywords**
 Following words are reserverd as keywords and cannot be used as variables.
