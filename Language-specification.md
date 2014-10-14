@@ -62,6 +62,7 @@ HashMap<Type, Type> hm = new HashMap<Type, Type>();
 * `do {...} while (...)`
 * `foreach (...) {...}`
 * `for (...) {...}`
+
 ###Examples
 `int counter = 0;
  while (counter < 10) do {
@@ -87,6 +88,7 @@ HashMap<Type, Type> hm = new HashMap<Type, Type>();
 * `if (....) {...} else {...}`
 * `if (....) {...} elseif (...) {...}`
 * `switch (...) : case(...) {...; break;} case (...) : {...; break;} default : {....; break;}`
+
 ###Examples
 `if (a == 5) {
   a == 2 * a;
