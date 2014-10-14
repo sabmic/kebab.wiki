@@ -86,30 +86,64 @@ HashMap<Type, Type> hm = new HashMap<Type, Type>();
 * `if (...) {...}`
 * `if (....) {...} else {...}`
 * `if (....) {...} elseif (...) {...}`
-* `switch: case (...) : {...} break; case (...) : {...} break; default : {....} break;`
+* `switch (...) : case(...) {...; break;} case (...) : {...; break;} default : {....; break;}`
+###Examples
+`if (a == 5) {
+  a == 2 * a;
+}`
+`if (a == 10) {
+  a == 2 * a;
+} else {
+  a == 4 * a;
+}`
+`if (a == 20) {
+  a = 2 * a;
+} elseif (a == 40) {
+  a = 4 * a;
+} else {
+  a = 8 * a;
+}`
+`switch (a) :
+  case (1) : {a = a * 2; break;}
+  case (2) : {a = a * 4; break;}
+  DEFAULT: {a = a * 8; break;}
+`
 
-**Classes**
-** class NameOfClass { ... }
-** __constructor(...) {...}
-
-**Functions**
-return_type function nameOfFunctions(type Var1, type Var2, ... type VarX) {
-  ....;
-  return ....;
-}
-
-**Classes**
+##Classes
 * variables and functions: their visibility can be set as private or public (access level)
 * has to have contructor 
+* class NameOfClass { ... }
+* __constructor(...) {...}
 
-**Operators**
+###Examples
+`class MyClass() {
+  private int pom;
+
+  __constructor(int number) {
+    this->pom = number;
+  }
+
+  int doubleIt(int a) {
+    a = 2 * a;
+  }
+
+}`
+
+##Functions
+`return_type function nameOfFunctions(type Var1, type Var2, ... type VarX) {
+  ....;
+  return ....;
+}`
+
+
+##Operators
 * +,-,*,/, %
 * =, ==, !=, >, <, <>
 * &&, ||
 * NOT, AND, OR, IN
 
-**Example**
-class myClass {
+##Example
+`class myClass {
   private int pom = 0;
   public int i = 0;
 
@@ -121,4 +155,4 @@ class myClass {
 }
 
 myClass tralala = new myClass();
-int r = tralala->doubleValue(10)
+int r = tralala->doubleValue(10);`
