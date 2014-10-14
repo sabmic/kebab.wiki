@@ -12,7 +12,7 @@ It is possible to use two types of comments:
 ##Keywords
 Following words are reserverd as keywords and cannot be used as variables: 
 
-boolean, break, byte, case, char, class, const, continue, default, do, double, else, elseif, enum,          int,short, for, float, if, long, new,   private,  protected, public, return, switch, this, void, while
+boolean, break, byte, case, char, class, const, continue, default, do, double, else, elseif, enum,          int,short, for, float, if, long, new,   private,  protected, public, return, switch, this, void, while, AND, OR, NOT, IN, not, in
 
 #Types
 ##Primitive Types
@@ -140,7 +140,7 @@ HashMap<Type, Type> hm = new HashMap<Type, Type>();
 * +,-,*,/, %
 * =, ==, !=, >, <, <>
 * &&, ||
-* NOT, AND, OR, IN
+* NOT, AND, OR, IN, and, or
 
 ##Example
 `class myClass {
