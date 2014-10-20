@@ -28,34 +28,34 @@ boolean, break, byte, case, char, class, const, continue, default, do, double, e
 ##Boolean
 represents true or false
 ###Examples
-`boolean myBoolean = true;`
+    boolean myBoolean = true;
 
 ##String
 represents sequence of text
 ###examples
-`string myString = "ahoj, ako sa mas?";`
+    string myString = "ahoj, ako sa mas?";
 
 ##Arrays
-type[] my_array = new type[size]
+`type[] my_array = new type[size]`
 ###Examples
-`int[] my_array = new int[10];`
+    int[] my_array = new int[10];
 
 ##Object
 it is an instance of the class
 ###Examples
-`MyObject myObject = new MyObject(int 10);`
+    MyObject myObject = new MyObject(int 10);
 
 ##Set
-Set<Type> s = new Set<Type>();
+`Set<Type> s = new Set<Type>();`
 ###Examples
-`Set<int> intSet = new Set<int>();`
-`intSet.insert(10)`
+    Set<int> intSet = new Set<int>();
+    intSet.insert(10)
 
 ##HashMap 
-HashMap<Type, Type> hm = new HashMap<Type, Type>();
+`HashMap<Type, Type> hm = new HashMap<Type, Type>();`
 ###Examples
-`HashMap<int, int> myHashMap = new HashMap<int, int>();`
-`myHashMap.insert(10,10);`
+    HashMap<int, int> myHashMap = new HashMap<int, int>();
+    myHashMap.insert(10,10);
 
 ##Forcycles
 * `while ... do {...}`
@@ -64,24 +64,24 @@ HashMap<Type, Type> hm = new HashMap<Type, Type>();
 * `for (...) {...}`
 
 ###Examples
-`int counter = 0;
- while (counter < 10) do {
-   counter = counter + 1;
-  }`
+    int counter = 0;
+    while (counter < 10) do {
+       counter = counter + 1;
+    }
 
- `int counter = 0;
-  do {
-    counter = counter + 1;
-  } while (counter < 10);`
+    int counter = 0;
+    do {
+        counter = counter + 1;
+    } while (counter < 10);
 
-  `int[] myArray = new int[10];
-   for (int i=0;i<10;i++) {
-      int[i] = i;
-   }
-   int sum = 0;
-   foreach(myArray as item) {
-     sum = sum + item;
-   }`
+    int[] myArray = new int[10];
+    for (int i=0;i<10;i++) {
+        int[i] = i;
+    }
+    int sum = 0;
+    foreach(myArray as item) {
+        sum = sum + item;
+    }
 
 ##Conditions
 * `if (...) {...}`
@@ -90,26 +90,34 @@ HashMap<Type, Type> hm = new HashMap<Type, Type>();
 * `switch (...) : case(...) {...; break;} case (...) : {...; break;} default : {....; break;}`
 
 ###Examples
-`if (a == 5) {
-  a == 2 * a;
-}`
-`if (a == 10) {
-  a == 2 * a;
-} else {
-  a == 4 * a;
-}`
-`if (a == 20) {
-  a = 2 * a;
-} elseif (a == 40) {
-  a = 4 * a;
-} else {
-  a = 8 * a;
-}`
-`switch (a) :
-  case (1) : {a = a * 2; break;}
-  case (2) : {a = a * 4; break;}
-  DEFAULT: {a = a * 8; break;}
-`
+    if (a == 5) {
+        a == 2 * a;
+    }
+    if (a == 10) {
+        a == 2 * a;
+    } else {
+        a == 4 * a;
+    }
+    if (a == 20) {
+        a = 2 * a;
+    } elseif (a == 40) {
+        a = 4 * a;
+    } else {
+        a = 8 * a;
+    }
+    switch (a) :
+        case (1) : {
+            a = a * 2; 
+            break;
+        }
+        case (2) : {
+            a = a * 4; 
+            break;
+        }
+        DEFAULT: { 
+            a = a * 8; 
+            break;
+        }
 
 ##Classes
 * variables and functions: their visibility can be set as private or public (access level)
@@ -118,24 +126,24 @@ HashMap<Type, Type> hm = new HashMap<Type, Type>();
 * __constructor(...) {...}
 
 ###Examples
-`class MyClass() {
-  private int pom;
+    class MyClass() {
+        private int pom;
 
-  __constructor(int number) {
-    this->pom = number;
-  }
+        __constructor(int number) {
+            this->pom = number;
+        }
 
-  int doubleIt(int a) {
-    a = 2 * a;
-  }
-
-}`
+        int doubleIt(int a) {
+            a = 2 * a;
+        }
+    }
 
 ##Functions
-`return_type function nameOfFunctions(type Var1, type Var2, ... type VarX) {
-  ....;
-  return ....;
-}`
+    return_type function nameOfFunctions(type Var1, type Var2, ... type VarX) 
+    {
+        ....;
+        return ....;
+    }
 
 
 ##Operators
@@ -145,16 +153,15 @@ HashMap<Type, Type> hm = new HashMap<Type, Type>();
 * NOT, AND, OR, IN, and, or
 
 ##Example
-`class myClass {
-  private int pom = 0;
-  public int i = 0;
+    class myClass {
+        private int pom = 0;
+        public int i = 0;
 
-  public int function doubleValue(int a) {
-    int result = a * 2;
-    return result;
-  }
+        public int function doubleValue(int a) {
+            int result = a * 2;
+            return result;
+        }
+    }
 
-}
-
-myClass tralala = new myClass();
-int r = tralala->doubleValue(10);`
+    myClass tralala = new myClass();
+    int r = tralala->doubleValue(10);
