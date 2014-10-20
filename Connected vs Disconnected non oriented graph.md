@@ -1,4 +1,4 @@
-class Edge
+    class Edge
     {
         private int x;
         private int y;
