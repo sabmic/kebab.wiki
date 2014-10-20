@@ -1,15 +1,15 @@
-````class Edge ````
-````{````
-  ````private int x;````
-  ````private int y;````
-  ````private boolean visited;````
+class Edge
+    {
+        private int x;
+        private int y;
+        private boolean visited;
 
-  ````__constructor(int x, int y)````
-  ````{````
-    ````this.x = x;````
-    ````this.y = y;````
-    ````this.visited = false;````
-  ````}````
+        __constructor(int x, int y)
+        {
+            this.x = x;
+            this.y = y;
+            this.visited = false;
+        }
 
   ````public int getParnter(int V) {````
     ````if (this.x == V) {````
