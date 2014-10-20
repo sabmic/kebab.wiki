@@ -18,12 +18,12 @@ boolean, break, byte, case, char, class, const, continue, default, do, double, e
 ##Primitive Types
  byte, short, int, long, char,  float, double  
 ###Examples
-`byte myByte = 2;`
-`short myShort = 10;`
-`int myInt = 12;`
-`long myLong = 34`;
-`char myChar = 'A';`
-`float myFloat = 10.20;`
+* `byte myByte = 2;`
+* `short myShort = 10;`
+* `int myInt = 12;`
+* `long myLong = 34`;
+* `char myChar = 'A';`
+* `float myFloat = 10.20;`
 
 ##Boolean
 represents true or false
