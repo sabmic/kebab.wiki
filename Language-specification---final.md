@@ -125,6 +125,7 @@ represents sequence of text
 * NOT, AND, OR, IN
 
 ##Example
+
 class myClass {
         int pom = 0;
         int i = 0;
