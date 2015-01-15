@@ -4,6 +4,11 @@ KeBab is Turing-complete language supporting C's external functions, that suppor
 
 The name of variables, classes or functions is a string composed of characters, digits or underscores. It can not started with a digit. 
 
+#Reading/Writing to standart input:
+* readInt() - reads integer value
+* readChar() - reads char value
+* pritn(value) - prints given value that can be: string or one of the primitive types
+
 #Comments
 It is possible to use two types of comments:
 * // your_comment
