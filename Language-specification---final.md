@@ -7,7 +7,7 @@ The name of variables, classes or functions is a string composed of characters, 
 #Reading/Writing to standart input:
 * readInt() - reads integer value
 * readChar() - reads char value
-* pritn(value) - prints given value that can be: string or one of the primitive types
+* print(value) - prints given value that can be: string or one of the primitive types
 
 #Comments
 It is possible to use two types of comments:
