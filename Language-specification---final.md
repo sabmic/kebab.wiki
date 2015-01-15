@@ -126,7 +126,7 @@ represents sequence of text
 
 ##Example
 
-class myClass {
+    class myClass {
         int pom = 0;
         int i = 0;
 
@@ -148,4 +148,4 @@ class myClass {
         print(intSet.size()); //prints 2
         intSet.insertUnique(10); 
         print(intSet.size()); //prints 2
-}
+    }
